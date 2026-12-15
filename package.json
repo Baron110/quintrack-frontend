@@ -1,0 +1,10 @@
+{
+  "name": "quintrack-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/ui.test.js && node test/server.test.js"
+  },
+  "engines": { "node": ">=22" }
+}
